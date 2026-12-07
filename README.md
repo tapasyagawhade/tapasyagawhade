@@ -1,15 +1,16 @@
 # Hi there, I'm Tapasya Gawhade 👋
 
-I'm a **MERN Stack Developer** from India, passionate about building scalable, user-friendly full-stack web applications using **React, Node.js, Express, and MongoDB**.
+Full-Stack Software Developer from India crafting high-performance, end-to-end web products using React, Next.js, TypeScript, Express, and PostgreSQL/MongoDB—with a strong focus on clean APIs, system design, and AI-powered workflows.
 
 ---
 
-### 🚀 About Me
-- 🔭 Building full-stack web apps with **React, Node.js, Express, and MongoDB**
-- 🌱 Currently learning **System Design** and **Advanced Backend Patterns**
-- 💬 Ask me about **JavaScript, React, REST APIs, and MongoDB**
+## 🚀 About Me
 
----
+- 🔭 Architecting end-to-end, type-safe web applications with **Next.js, TypeScript, Node.js, and MongoDB/PostgreSQL**
+- 🤖 Building production-ready **AI features** using **OpenAI/Gemini/Claude APIs, Vercel AI SDK, and RAG pipelines**
+- 🌱 Deepening my expertise in **Distributed Systems, Redis Caching, and Dockerized Deployments**
+- 💬 Ask me about **Full-Stack MERN, Next.js App Router, REST APIs, and LLM Integrations**
+- ⚡ Open to **Full-Stack & AI Engineering Internship** opportunities
 
 ### 🛠️ Tech Stack & Skills
 
